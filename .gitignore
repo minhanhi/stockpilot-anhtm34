@@ -1,0 +1,20 @@
+# Maven Build Output
+target/
+dependency-reduced-pom.xml
+
+# Embedded H2 Database Data Directory
+data/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+nbproject/
+.nb-gradle/
+*.nb-workspace
+
+# System Files
+Thumbs.db
+.DS_Store

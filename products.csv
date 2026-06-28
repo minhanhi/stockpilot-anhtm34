@@ -1,0 +1,12 @@
+sku,name,category,price,stock_quantity
+ELC-1001,Wireless Mouse,Electronics,29.99,150
+ELC-1002,Mechanical Keyboard,Electronics,89.99,60
+ELC-1003,USB-C Hub,Electronics,19.99,200
+OFC-2001,Ergonomic Chair,Furniture,249.99,15
+OFC-2002,Standing Desk,Furniture,399.99,8
+OFC-2003,LED Desk Lamp,Furniture,34.99,45
+STN-3001,Hardcover Notebook,Stationery,12.50,120
+STN-3002,Premium Gel Pens,Stationery,9.99,350
+STN-3003,Desk Organizer,Stationery,24.50,75
+FIT-4001,Fitness Tracker,Sports,49.99,50
+FIT-4002,Water Bottle,Sports,15.99,300
